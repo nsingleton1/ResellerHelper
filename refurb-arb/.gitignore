@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite
+*.db
+.cache/
+.env
+.venv/
+htmlcov/
+.pytest_cache/
+playwright-report/
+outputs/results_*.csv
+outputs/results_*.md
