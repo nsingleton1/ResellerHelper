@@ -1,0 +1,7 @@
+# Example product queries for refurb arbitrage analysis
+- query: "MacBook Pro 14-inch M1 Pro 16GB 512GB"
+  category: mac
+- query: "iPad Pro 12.9 128GB"
+  category: ipad
+- query: "iPhone 13 Pro Max 256GB"
+  category: iphone
