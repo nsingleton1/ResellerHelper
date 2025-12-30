@@ -66,6 +66,44 @@ refurbarb --query "Mac mini M2 16GB" --ignore-robots
 Reports are written to `outputs/results_<timestamp>.csv` and
 `outputs/results_<timestamp>.md`.
 
+## Spending Tracker (Local CSV + SQLite)
+
+If you want to understand where your money is going, you can use the local
+spending tracker. It imports CSV exports from budgeting tools (such as YNAB) or
+bank statements and writes a summarized report plus category totals.
+
+### Example CSV headers
+
+The import expects columns similar to:
+
+```
+Date,Payee,Category,Memo,Outflow,Inflow
+```
+
+It can also handle a single `Amount` column (positive for inflow, negative for
+spend).
+
+### Import transactions
+
+```bash
+refurbarb-spend import --csv inputs/transactions.csv --db outputs/spend.db
+```
+
+### Generate a report
+
+```bash
+refurbarb-spend report --db outputs/spend.db --output-dir outputs
+```
+
+### One-shot import + report
+
+```bash
+refurbarb-spend run --csv inputs/transactions.csv --db outputs/spend.db
+```
+
+Reports are written to `outputs/spend_report_<timestamp>.md` and
+`outputs/spend_category_totals_<timestamp>.csv`.
+
 ## Inputs
 
 `inputs/products.yaml`

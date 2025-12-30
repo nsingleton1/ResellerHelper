@@ -25,6 +25,7 @@ dev = [
 
 [project.scripts]
 refurbarb = "refurbarb.cli:main"
+refurbarb-spend = "refurbarb.spend_tracker:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
